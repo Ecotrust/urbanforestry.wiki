@@ -1,55 +1,36 @@
-# Outline of Tool Development Process  
+# Outline of Tool Development Approach & Process  
 
-> **- "…Clarify the methodological approach of the tool design, including software specification, opportunities for using cloud based architecture, the technical details specific to coding standards, connections to any backend modeling framework, content management and data layer management."**  
+##Software Specification:  
 
-##Software Specification  
-
-The Urban Forest tool will embrase open source technologies 
-
-opportunities for using cloud based architecture
-
-technical details specific to coding standards
-
-##backend modeling framework  
+- Leaflet.js, Openlayers
+- GeoDjango, Django
+- PostGIS
+- Madrona
+- Mapbox
+- Mapnik
 
 
+##Opportunities for using cloud based architecture:
+
+Cloud based architecture will be utilized for software requirements where appropriate. Best practices will be observed while utilizing cloud based architecture. Use of cloud servers will improve the speed of site content delivery to users. Use of cloud servers will allow for greater flexibility in number of servers & costs. Costs could change greatly depending on usage and is generally higher than shared hosting. 
 
 
-##content management  
+##Technical details specific to coding standards:  
 
-Content management will occur via an admin dashboard through a content management system (cms).
+Git will be used as the version control tool. Github will host the git repository and facilitate collaboration, communication, documentation, milestones, tasks, and issues. Documentation on Github will provide details for maintaining, changing, and using software.  
+
+
+##Backend modeling framework  
+
+The software will most likely reside on a Linux machine running the latest version of Apache. The software will run on the Python framework Django. The database will use PostGIS. Web mapping and GIS will utilize Mapbox, Mapnik, GDAL, Leaflet or OpenLayers, GEOS, and other libraries where appropriate. An API will be used to communicate between the server and client.
+
+
+##Content management  
+
+Content management will occur via an admin dashboard provided through Django. 
   
 
 ##Data layer management  
 
-Add or edit trees from an admin dashboard. Trees will be assigned parameters that will make each unique. Tree parameters will be editable. Data will be visualized using assigned parameters. *Data will also be downloadable as a comma separated value (.csv) file.*
+Add or edit trees from an admin dashboard. Trees will be assigned parameters that will make each unique. Tree parameters will be editable. Data will be visualized using assigned parameters. Data will also be downloadable for use in other software.
 
-
-_____   
-
-User Accounts
-- Create user account(s) or have user(s) register
-- Assign permission level (i.e., is municipality manager and/or can add trees)
-- Sign in
-
-Enroll Tree / Edit
-- Unique ID
-- Location
-- Photos
-- Radius, Treatment, land class, species, ... ?
-- Stand (group trees together in a stand ?
-- Treatment (or set a stand treatment which would apply to all trees in stand) ?
-- Plan for tree (volume, age, etc.) ?
-
-Tree Data
-- secured
-- share with collaborators or make all viewable to all users ?
-- determine if publicly viewable ? 
-- comments from public facing site ?
-- 
-
-
-
-
-
-Determine enrollment criteria
