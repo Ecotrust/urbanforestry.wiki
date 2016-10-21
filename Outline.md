@@ -1,11 +1,8 @@
 #Outline of Tool Development Approach & Process  
 
-[[Software Specification|Software-Specification]]  
-
-_____   
 
 
-##Software Specification Software-Specification :  
+##Software Specification:  
 
 - Leaflet.js, Openlayers
 - GeoDjango, Django
